@@ -1,2 +1,16 @@
-# Age-calculator-
-This is a simple Age Calculator built with Python. It calculates the user's age from their birth date. The program provides accurate age in years. This project is perfect for Python beginners.
+from datetime import datetime
+
+print("=== Age Calculator ===")
+
+birth_year = int(input("Enter your birth year: "))
+birth_month = int(input("Enter your birth month (1-12): "))
+birth_day = int(input("Enter your birth day: "))
+
+today = datetime.today()
+
+age = today.year - birth_year
+
+if (today.month, today.day) < (birth_month, birth_day):
+    age -= 1
+
+print(f"\nYour age is {age} years.")
